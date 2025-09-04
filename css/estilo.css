@@ -8,11 +8,13 @@
     text-decoration: none;
     border: none;
     outline: none;
-    font-family: "Montserrat", sans-serif
+    font-family: "Montserrat", sans-serif;
+    height: auto;
 }
 
 html {
-    font-size: 62.5%
+    font-size: 62.5%;
+    scroll-padding-top: 80px;
 }
 
 body {
@@ -273,4 +275,16 @@ span {
     #menu-toggle:checked ~ nav{
         display: block;
     }
+}
+.blocos h3{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    border-left: 3px solid #447BBE;
+    padding-left: 1.5rem;
+    color: #447BBE;
+}
+.blocos p{
+    font-size: 1.8rem;
+    line-height: 1.7;
+    color: white;
 }
